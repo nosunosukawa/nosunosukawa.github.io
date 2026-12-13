@@ -1,3 +1,5 @@
-# nosunosukawa.github.io
+# のす工房（Nosu Works）
 
-ドメインの直下に置く robots.txt だけのリポジトリ（GitHub Pages は robots.txt をドメインの直下でしか読まない）。各アプリのサイトは別のリポジトリ。2026-12-14 社長の指示で作成。
+アプリの紹介サイトは、それぞれのページにあります。
+
+- [ふりがな整備士](https://nosunosukawa.github.io/seibisolo-site/)
