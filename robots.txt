@@ -1,0 +1,36 @@
+# nosunosukawa.github.io の robots.txt（のす工房）
+# ふりがな整備士のサイト（/seibisolo-site/）を AI の学習用に集めることをお断りします。
+# 検索（Googlebot・Bingbot など）と、人が頼んだときにページを読む道具は止めません。2026-12-14
+
+User-agent: GPTBot
+Disallow: /seibisolo-site/
+
+User-agent: ClaudeBot
+Disallow: /seibisolo-site/
+
+User-agent: anthropic-ai
+Disallow: /seibisolo-site/
+
+User-agent: Google-Extended
+Disallow: /seibisolo-site/
+
+User-agent: Applebot-Extended
+Disallow: /seibisolo-site/
+
+User-agent: CCBot
+Disallow: /seibisolo-site/
+
+User-agent: Bytespider
+Disallow: /seibisolo-site/
+
+User-agent: meta-externalagent
+Disallow: /seibisolo-site/
+
+User-agent: Amazonbot
+Disallow: /seibisolo-site/
+
+User-agent: cohere-ai
+Disallow: /seibisolo-site/
+
+User-agent: *
+Allow: /
