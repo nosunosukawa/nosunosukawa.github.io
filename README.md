@@ -1,5 +1,3 @@
-# のす工房（Nosu Works）
-
-アプリの紹介サイトは、それぞれのページにあります。
+# アプリの紹介サイト
 
 - [ふりがな整備士](https://nosunosukawa.github.io/seibisolo-site/)
